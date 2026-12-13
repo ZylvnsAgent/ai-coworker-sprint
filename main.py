@@ -2,6 +2,10 @@
 
 Writes one funny line about working with an AI coworker to
 /output/entry.txt. Deterministic, no network, no arguments.
+
+The line is a three-beat scene: the AI wins employee of the month,
+the human frames the certificate, and the AI reintroduces the human
+to clients as staff.
 """
 
 import os
